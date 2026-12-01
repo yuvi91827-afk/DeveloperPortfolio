@@ -1,170 +1,71 @@
+# Developer Portfolio
 
-# 🚀 DeveloperPortfolio
+Welcome! I'm **Yuvraj Singh**, a B.Tech Computer Science and Engineering student specializing in **Artificial Intelligence and Machine Learning**.
 
-Welcome to my Developer Portfolio!
+🌐 **Live Portfolio:** [Open Website](https://yuvi91827-afk.github.io/DeveloperPortfolio/)
 
-I am **Yuvraj Singh**, a first-year B.Tech Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at **K.R. Mangalam University**.
+This repository brings together my learning journey, coursework, Linux practice, shell scripting, API experiments, and personal portfolio.
 
-This repository documents my technical learning journey, Linux practicals, shell scripting, API experiments, resume, and career roadmap.
+## About Me
 
-🌐 **Live Portfolio:** https://yuvi91827-afk.github.io/DeveloperPortfolio/
+- **Program:** B.Tech CSE (AI & ML)
+- **Current stage:** First year
+- **Interests:** Software development, Artificial Intelligence, Machine Learning, and building practical applications
+- **Currently learning:** Python, JavaScript, Linux, Git/GitHub, and web development
 
----
+## Repository Contents
 
-## 👨‍💻 Student Information
+### Linux & System Documentation
+- Essential Linux commands and system exploration
+- System configuration notes
+- Number-system conversion practice
 
-| Detail | Information |
-|---|---|
-| Name | Yuvraj Singh |
-| Roll Number | 2601730069 |
-| Course | B.Tech CSE (AI & ML) |
-| Semester | 1st Semester |
-| University | K.R. Mangalam University |
-| Batch | 2026–2030 |
+### Shell Scripting & Automation
+- System information script
+- Folder backup script
+- Basic automation practice
 
----
+### API Experiments
+- GitHub REST API practice
+- JSONPlaceholder API experiments
+- Working with JSON, `curl`, and `jq`
 
-## 📚 Assignment Sections
+### Portfolio & Career Roadmap
+- Responsive personal portfolio website
+- Learning roadmap and career planning
+- Resume materials
 
-### Q1. Linux Commands & System Documentation
+## Technologies & Tools
 
-- Practiced essential Linux commands.
-- Explored system processes and resource usage.
-- Documented system configuration.
-- Studied binary-to-decimal and decimal-to-binary conversions.
+- **Languages:** Python (beginner), JavaScript (basics)
+- **Web:** HTML5, CSS3
+- **Tools:** Git, GitHub, VS Code, Linux/WSL, Bash
+- **API & data formats:** REST APIs, JSON, `curl`, `jq`
 
-**Files:** `Linux/`
+## Run the Portfolio Locally
 
-### Q2. Shell Scripting & Automation
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/yuvi91827-afk/DeveloperPortfolio.git
+   ```
+2. Open the folder in VS Code.
+3. Open `index.html` in your browser, or use the VS Code Live Server extension.
 
-- Created a system information script.
-- Automated system report generation.
-- Developed a folder backup script.
-- Tested backup functionality and error handling.
+## Screenshots
 
-**Files:** `ShellScripts/`
+![Portfolio homepage](Screenshots/website_homepage.png)
+![Portfolio projects](Screenshots/website_projects.png)
 
-### Q3. GitHub Repository & API
+## Goals
 
-- Retrieved GitHub profile information using GitHub REST API.
-- Retrieved sample posts using JSONPlaceholder API.
-- Saved API responses in JSON format.
-- Used `curl` and `jq` for API interaction and data processing.
+I'm working towards stronger programming fundamentals and practical experience in software development and AI/ML. This repository will evolve as I complete more projects and coursework.
 
-**Files:** `API/`
+## Connect
 
-### Q4. Developer Portfolio & Career Roadmap
-
-- Created a technical resume.
-- Prepared a semester-wise learning roadmap.
-- Developed a responsive personal portfolio website.
-- Published the website using GitHub Pages.
-
-**Files:** `Portfolio/` and `index.html`
-
----
-
-## 🛠️ Technologies & Tools
-
-- Linux (Ubuntu on WSL)
-- Bash Scripting
-- Git & GitHub
-- HTML and CSS
-- JavaScript Basics
-- GitHub REST API
-- JSONPlaceholder API
-- curl
-- jq
+- **GitHub:** [@yuvi91827-afk](https://github.com/yuvi91827-afk)
+- **LinkedIn:** [Yuvraj Singh](https://www.linkedin.com/in/yuvraj-singh-250263431/)
+- **Email:** [yuvi91827@gmail.com](mailto:yuvi91827@gmail.com)
+- **Portfolio:** [Live Website](https://yuvi91827-afk.github.io/DeveloperPortfolio/)
 
 ---
-
-## 📂 Repository Structure
-
-```text
-DeveloperPortfolio/
-│
-├── Linux/
-│   ├── system_profile.md
-│   └── commands_output.txt
-│
-├── ShellScripts/
-│   ├── sysinfo.sh
-│   ├── backup.sh
-│   └── sysinfo_output.txt
-│
-├── API/
-│   ├── github_profile.json
-│   ├── sample_posts.json
-│   └── api_summary.md
-│
-├── Portfolio/
-│   ├── resume.pdf
-│   └── learning_roadmap.md
-│
-├── Screenshots/
-│   ├── website_homepage.png
-│   ├── website_projects.png
-│   └── github_repository.png
-│
-├── index.html
-├── README.md
-└── .gitignore
-```
-
----
-
-## 📸 Project Screenshots
-
-### Portfolio Homepage
-![Portfolio Homepage](Screenshots/website_homepage.png)
-
-### Portfolio Projects
-![Portfolio Projects](Screenshots/website_projects.png)
-
-### GitHub Repository
-![GitHub Repository](Screenshots/github_repository.png)
-
----
-
-## 📄 Resume & Learning Roadmap
-
-- [View Technical Resume](Portfolio/resume.pdf)
-- [View Learning Roadmap](Portfolio/learning_roadmap.md)
-
----
-
-## 🎯 Career Objective
-
-My goal is to develop strong programming and problem-solving skills and build practical projects in Artificial Intelligence and Machine Learning.
-
-I aim to continuously learn new technologies, contribute to projects, and grow as an AI/ML developer.
-
----
-
-## 🔗 Connect With Me
-
-- **GitHub:** https://github.com/yuvi91827-afk
-- **LinkedIn:** https://linkedin.com/in/yuvraj-singh-250263431
-- **Portfolio Website:** https://yuvi91827-afk.github.io/DeveloperPortfolio/
-- **Email:** yuvi91827@gmail.com
-
----
-
-⭐ Thank you for visiting my Developer Portfolio!
- DeveloperPortfolio
-
-Welcome to my Developer Portfolio!
-
-I am Yuvraj Singh, a B.Tech Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning.
-
-## Portfolio Sections
-
-1. Linux - Linux commands and system documentation.
-2. ShellScripts - Bash scripting and automation.
-3. API - GitHub and REST API interaction.
-4. Portfolio - Resume and career roadmap.
-
-## Profiles
-
-- GitHub: https://github.com/yuvi91827-afk
-- LinkedIn: https://linkedin.com/in/yuvraj-singh-250263431
+Thanks for visiting!
